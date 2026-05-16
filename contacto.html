@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Mi Blog</title>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <h1>Blog</h1>
+            </div>
+            <div class="menu">
+                <nav>
+                    <ul>
+                        <li><a href="inicio.html">Inicio</a></li>
+                        <li><a href="perfil.html">Perfil</a></li>
+                        <li><a href="proyectos.html">Proyectos</a></li>
+                        <li><a href="experiencia.html">Experiencia</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="formulario-contacto-contenedor">
+
+            <h2>Contáctame</h2>
+
+            <form action="confirmacion-contacto.html" method="get">
+
+                <div class="grupo-formulario">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="correo">Correo</label>
+                    <input type="email" id="correo" name="correo" placeholder="tu.correo@ejemplo.com" required>
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="6" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                </div>
+
+                <div class="boton-formulario">
+                    <button type="submit">Enviar mensaje</button>
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
