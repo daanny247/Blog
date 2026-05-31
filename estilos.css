@@ -1,0 +1,499 @@
+/* ===================================================
+   VARIABLES
+=================================================== */
+
+:root {
+    --color-fondo: #f8f5ff;
+    --color-primario: #7c3aed;
+    --color-secundario: #0891b2;
+    --color-texto: #1e1b4b;
+    --color-tarjeta: #ffffff;
+    --fuente: 'Segoe UI', sans-serif;
+}
+
+/* ===================================================
+   RESET
+=================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===================================================
+   BODY
+=================================================== */
+
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: var(--fuente);
+    line-height: 1.7;
+}
+
+/* ===================================================
+   NAVEGACION
+=================================================== */
+
+header {
+    background-color: white;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+.logo h1 {
+    color: var(--color-primario);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--color-texto);
+}
+
+nav a:hover {
+    color: var(--color-secundario);
+}
+
+nav a.activo {
+    color: var(--color-primario);
+    font-weight: bold;
+}
+
+/* ===================================================
+   INICIO
+=================================================== */
+
+.presentacion {
+    padding: 80px 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.imagen-perfil img {
+    border-radius: 20px;
+}
+
+.informacion {
+    max-width: 600px;
+}
+
+.nombre h2 {
+    color: var(--color-primario);
+    font-size: 2.2rem;
+}
+
+.profesion p {
+    color: var(--color-secundario);
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.descripcion p {
+    color: #4b5563;
+    margin-bottom: 20px;
+}
+
+.boton button {
+    background-color: var(--color-primario);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.boton button:hover {
+    background-color: var(--color-secundario);
+}
+
+.sobre-mi {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.sobre-mi h2 {
+    color: var(--color-secundario);
+    margin-bottom: 30px;
+}
+
+.contenido-sobre-mi {
+    max-width: 700px;
+    margin: auto;
+    background-color: var(--color-tarjeta);
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid #ede9fe;
+}
+
+.accesos-rapidos {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.accesos-rapidos h2 {
+    color: var(--color-secundario);
+    margin-bottom: 40px;
+}
+
+.contenedor-accesos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.acceso {
+    background-color: var(--color-tarjeta);
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid #ede9fe;
+    width: 180px;
+    text-decoration: none;
+    color: var(--color-texto);
+}
+
+.acceso img {
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.acceso p {
+    font-weight: bold;
+}
+
+/* ===================================================
+   PERFIL
+=================================================== */
+
+.perfil-principal {
+    padding: 80px 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.imagen-perfil-circular img {
+    border-radius: 50%;
+}
+
+.bloques-informacion {
+    max-width: 500px;
+}
+
+.campo-perfil {
+    background-color: white;
+    border: 1px solid #ede9fe;
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.campo-perfil strong {
+    color: var(--color-primario);
+}
+
+.perfil-descripcion-contenedor {
+    padding: 0 60px 80px;
+    text-align: center;
+}
+
+.perfil-descripcion-contenedor h3 {
+    color: var(--color-secundario);
+    margin-bottom: 20px;
+}
+
+.bloque-descripcion-texto {
+    max-width: 800px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid #ede9fe;
+}
+
+/* ===================================================
+   PROYECTOS
+=================================================== */
+
+.lista-proyectos {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.lista-proyectos h2 {
+    color: var(--color-secundario);
+    margin-bottom: 40px;
+}
+
+.contenedor-proyectos-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.tarjeta-proyecto {
+    width: 300px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid #ede9fe;
+}
+
+.tarjeta-proyecto img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.info-proyecto-tarjeta h4 {
+    color: var(--color-primario);
+    margin-bottom: 10px;
+}
+
+.info-proyecto-tarjeta p {
+    margin-bottom: 15px;
+}
+
+.info-proyecto-tarjeta button {
+    background-color: var(--color-primario);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* ===================================================
+   DETALLE PROYECTOS
+=================================================== */
+
+.vista-detalle-proyecto {
+    padding: 60px;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.columna-multimedia {
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid #ede9fe;
+}
+
+.imagen-principal img {
+    border-radius: 15px;
+}
+
+.columna-detalles-texto {
+    max-width: 500px;
+}
+
+.nombre-proyecto-detalle h2 {
+    color: var(--color-primario);
+    margin-bottom: 20px;
+}
+
+.descripcion-proyecto-detalle {
+    margin-bottom: 25px;
+}
+
+.contenedor-tags span {
+    display: inline-block;
+    background-color: #ede9fe;
+    color: var(--color-primario);
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin: 5px;
+}
+
+/* ===================================================
+   EXPERIENCIA
+=================================================== */
+
+.seccion-experiencia {
+    padding: 80px 60px;
+}
+
+.seccion-experiencia h2 {
+    text-align: center;
+    color: var(--color-secundario);
+    margin-bottom: 40px;
+}
+
+.bloque-experiencia {
+    max-width: 900px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid #ede9fe;
+}
+
+.imagen-empresa {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.campo-exp {
+    margin-bottom: 15px;
+}
+
+.accion-experiencia {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.accion-experiencia button {
+    background-color: var(--color-primario);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* ===================================================
+   DETALLE EXPERIENCIA
+=================================================== */
+
+.boton-regresar {
+    padding: 30px 60px 0;
+}
+
+.boton-regresar button {
+    background-color: var(--color-secundario);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.vista-detalle-experiencia {
+    padding: 40px 60px 80px;
+}
+
+.bloque-superior-detalle,
+.bloque-logros-experiencia {
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid #ede9fe;
+    margin-bottom: 30px;
+}
+
+.imagen-detalle-empresa {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.campo-detalle {
+    margin-bottom: 15px;
+}
+
+.bloque-logros-experiencia h3 {
+    color: var(--color-secundario);
+    margin-bottom: 15px;
+}
+
+.bloque-logros-experiencia ul {
+    padding-left: 20px;
+}
+
+/* ===================================================
+   CONTACTO
+=================================================== */
+
+.formulario-contacto-contenedor {
+    max-width: 700px;
+    margin: auto;
+    padding: 80px 60px;
+}
+
+.formulario-contacto-contenedor h2 {
+    text-align: center;
+    color: var(--color-secundario);
+    margin-bottom: 40px;
+}
+
+form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid #ede9fe;
+}
+
+.grupo-formulario {
+    margin-bottom: 20px;
+}
+
+.grupo-formulario label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.grupo-formulario input,
+.grupo-formulario textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+}
+
+.boton-formulario {
+    text-align: center;
+}
+
+.boton-formulario button {
+    background-color: var(--color-primario);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* ===================================================
+   CONFIRMACION CONTACTO
+=================================================== */
+
+.pantalla-confirmacion {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.texto-confirmacion {
+    font-size: 1.5rem;
+    color: var(--color-primario);
+}
+
+.accion-confirmacion button {
+    background-color: var(--color-primario);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+}
